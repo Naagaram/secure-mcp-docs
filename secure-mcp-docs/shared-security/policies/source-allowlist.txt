@@ -1,0 +1,14 @@
+docs.aws.amazon.com
+learn.microsoft.com
+cloud.google.com
+developer.okta.com
+auth0.com
+oauth.net
+openid.net
+owasp.org
+nist.gov
+cisecurity.org
+kubernetes.io
+developer.hashicorp.com
+docs.docker.com
+kafka.apache.org

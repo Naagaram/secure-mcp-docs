@@ -1,0 +1,37 @@
+{
+  "roles": {
+    "reader": {
+      "scopes": [
+        "docs:search",
+        "docs:get",
+        "sources:list"
+      ],
+      "max_classification": "public"
+    },
+    "analyst": {
+      "scopes": [
+        "docs:search",
+        "docs:get",
+        "sources:list"
+      ],
+      "max_classification": "internal"
+    },
+    "security_engineer": {
+      "scopes": [
+        "docs:search",
+        "docs:get",
+        "sources:list"
+      ],
+      "max_classification": "confidential"
+    },
+    "admin": {
+      "scopes": [
+        "docs:search",
+        "docs:get",
+        "sources:list",
+        "docs:ingest"
+      ],
+      "max_classification": "restricted"
+    }
+  }
+}

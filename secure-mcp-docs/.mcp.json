@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "secure-mcp-docs": {
+      "command": "node",
+      "args": [
+        "/Users/saisrinaagaramkonakalla/github/doc-mcp/secure-mcp-docs/mcp-server/dist/mcp-stdio.js"
+      ],
+      "env": {
+        "CHUNK_STORE_PATH": "/Users/saisrinaagaramkonakalla/github/doc-mcp/secure-mcp-docs/data/chunks.jsonl",
+        "MCP_MAX_CLASSIFICATION": "public"
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{"url":"https://docs.aws.amazon.com/iam/","source":"AWS","product":"IAM","category":"identity","trust_score":0.98,"classification":"public"}
+{"url":"https://learn.microsoft.com/en-us/azure/active-directory/fundamentals/","source":"Azure","product":"Entra ID","category":"identity","trust_score":0.98,"classification":"public"}
+{"url":"https://cloud.google.com/iam/docs","source":"GCP","product":"Cloud IAM","category":"identity","trust_score":0.98,"classification":"public"}
+{"url":"https://developer.okta.com/docs/guides/implement-oauth-for-okta-serviceapp/main/","source":"Okta","product":"OAuth Service Apps","category":"identity","trust_score":0.97,"classification":"public"}
+{"url":"https://developer.okta.com/docs/guides/mfa/","source":"Okta","product":"MFA Guides","category":"identity","trust_score":0.97,"classification":"public"}
+{"url":"https://auth0.com/docs/get-started/authentication-and-authorization-flow/client-credentials-flow","source":"Auth0","product":"Client Credentials Flow","category":"identity","trust_score":0.97,"classification":"public"}
+{"url":"https://auth0.com/docs/secure/multi-factor-authentication","source":"Auth0","product":"MFA","category":"identity","trust_score":0.97,"classification":"public"}
+{"url":"https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa.html","source":"AWS","product":"IAM MFA","category":"identity","trust_score":0.98,"classification":"public"}
+{"url":"https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mfa-howitworks","source":"Azure","product":"Entra MFA","category":"identity","trust_score":0.98,"classification":"public"}
+{"url":"https://oauth.net/2/","source":"OAuth","product":"OAuth 2.0","category":"standard","trust_score":0.99,"classification":"public"}
+{"url":"https://openid.net/developers/how-connect-works/","source":"OpenID","product":"OpenID Connect","category":"standard","trust_score":0.99,"classification":"public"}
+{"url":"https://owasp.org/Top10/","source":"OWASP","product":"Top 10","category":"standard","trust_score":0.99,"classification":"public"}
+{"url":"https://www.nist.gov/cyberframework","source":"NIST","product":"Cybersecurity Framework","category":"standard","trust_score":0.99,"classification":"public"}
+{"url":"https://pages.nist.gov/800-63-3/sp800-63b.html","source":"NIST","product":"SP 800-63B","category":"standard","trust_score":0.99,"classification":"public"}
+{"url":"https://www.cisecurity.org/cis-benchmarks","source":"CIS","product":"CIS Benchmarks","category":"standard","trust_score":0.99,"classification":"public"}
+{"url":"https://kubernetes.io/docs/concepts/security/","source":"Kubernetes","product":"Security","category":"devops","trust_score":0.98,"classification":"public"}
+{"url":"https://developer.hashicorp.com/terraform/language","source":"Terraform","product":"Language","category":"devops","trust_score":0.98,"classification":"public"}
+{"url":"https://docs.docker.com/engine/security/","source":"Docker","product":"Engine Security","category":"devops","trust_score":0.98,"classification":"public"}
+{"url":"https://kafka.apache.org/documentation/","source":"Kafka","product":"Documentation","category":"devops","trust_score":0.98,"classification":"public"}
