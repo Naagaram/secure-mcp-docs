@@ -85,6 +85,22 @@ make ingest \
 make start PORT=8080
 ```
 
+### 3.1) Open Admin UI
+
+Open:
+
+```text
+http://127.0.0.1:8080/admin
+```
+
+Features:
+
+- Search panel: test `search_docs` quickly.
+- Ingestion panel: trigger `ingest-all` from the UI.
+- Security & Health panel: inspect chunk store stats and ingestion status.
+
+Note: Admin ingestion action requires a token with `docs:ingest` scope and `admin` role.
+
 ### 4) Run MCP stdio transport (for MCP clients)
 
 ```bash

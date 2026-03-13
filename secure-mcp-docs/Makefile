@@ -21,7 +21,7 @@ INGEST_TRUST_SCORE ?= 0.97
 INGEST_CLASSIFICATION ?= public
 INGEST_TARGETS_FILE ?= ../shared-security/policies/ingestion-targets.jsonl
 
-.PHONY: help setup setup-mcp setup-ingestion build dev start mcp-stdio ingest ingest-all test test-mcp test-ingestion token smoke clean
+.PHONY: help setup setup-mcp setup-ingestion build dev start mcp-stdio ingest ingest-all test test-mcp test-ingestion token token-admin smoke clean
 
 help:
 	@echo "Targets:"
@@ -34,6 +34,7 @@ help:
 	@echo "  make ingest-all       - batch ingest curated documentation targets"
 	@echo "  make test             - run MCP + ingestion tests"
 	@echo "  make token            - print a short-lived test JWT"
+	@echo "  make token-admin      - print admin JWT with docs:ingest scope"
 	@echo "  make smoke            - call health + tools with a generated JWT"
 	@echo "  make clean            - remove local build/venv artifacts"
 
@@ -117,6 +118,26 @@ token:
 	.setIssuer(process.env.JWT_ISSUER ?? "$(JWT_ISSUER)") \
 	.setAudience(process.env.JWT_AUDIENCE ?? "$(JWT_AUDIENCE)") \
 	.setSubject("local-user") \
+	.setIssuedAt(now) \
+	.setExpirationTime(now + 300) \
+	.setJti(`jti-${now}-${Math.random()}`) \
+	.sign(secret); \
+	console.log(token);'
+
+token-admin:
+	@cd $(MCP_DIR) && node --input-type=module -e '\
+	import { SignJWT } from "jose"; \
+	const now = Math.floor(Date.now() / 1000); \
+	const secret = new TextEncoder().encode(process.env.JWT_SECRET ?? "$(JWT_SECRET)"); \
+	const token = await new SignJWT({ \
+	  role: "admin", \
+	  sid: "$(SESSION_ID)", \
+	  scope: "docs:search docs:get sources:list docs:ingest" \
+	}) \
+	.setProtectedHeader({ alg: "HS256" }) \
+	.setIssuer(process.env.JWT_ISSUER ?? "$(JWT_ISSUER)") \
+	.setAudience(process.env.JWT_AUDIENCE ?? "$(JWT_AUDIENCE)") \
+	.setSubject("local-admin") \
 	.setIssuedAt(now) \
 	.setExpirationTime(now + 300) \
 	.setJti(`jti-${now}-${Math.random()}`) \
